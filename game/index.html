@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sproutwick Almanac - a four-season gardening game</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #2e3c26; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #garden-canvas { display: block; cursor: none; image-rendering: auto; box-shadow: 0 0 40px rgba(0, 0, 0, 0.4); }
+</style>
+</head>
+<body>
+<canvas id="garden-canvas" width="1280" height="800" aria-label="Sproutwick Almanac: raised beds with crops at every growth stage, a watering can in hand, seed and harvest inventory, and the season calendar"></canvas>
+<script type="module" id="garden-game-boot" src="src/garden_game.js"></script>
+</body>
+</html>
